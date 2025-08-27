@@ -1,0 +1,23 @@
+/* Custom Cursor Effect */
+.cursor-trail {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: radial-gradient(circle, rgba(112, 202, 237, 0.9), rgba(196, 232, 229, 0.8), rgba(87, 201, 229, 0.7));
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(4px);
+  animation: fadeOut 0.8s linear forwards;
+}
+
+/* Cursor fade-out effect */
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(2);
+  }
+}

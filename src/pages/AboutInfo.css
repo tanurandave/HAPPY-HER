@@ -1,0 +1,7 @@
+.aboutinfo{
+    width: 400%;
+    height: 460px;
+    
+    background: linear-gradient(to right, #832eff, #dc9ed3,#fe4ff2);
+    /* background: linear-gradient(to right, #ffd1dc, #f7ed99, #ffa9f9); */
+}

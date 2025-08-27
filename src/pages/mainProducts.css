@@ -1,0 +1,288 @@
+.products-container {
+  text-align: center;
+  padding: 20px;
+/*   
+  background: linear-gradient(to right, #ffd1dc, #fff7ad, #ffb6c1); */
+  
+  background: linear-gradient(to right, #832eff, #dc9ed3,#fe4ff2);
+}
+
+.filter-section button {
+  margin: 5px;
+  padding: 10px;
+  cursor: pointer;
+  border: none;
+  background-color: #333;
+  color: white;
+  border-radius: 5px;
+}
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.product-card {
+  width: 200px;
+  margin: 15px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+}
+
+.buy-btn {
+  padding: 10px;
+  background-color: #ff6600;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Video Section */
+.video-section {
+  margin-top: 40px;
+}
+
+.video-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.video-card {
+  width: 200px;
+  margin: 15px;
+  cursor: pointer;
+}
+
+.video-thumbnail {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  transition: transform 0.3s;
+}
+
+.video-thumbnail:hover {
+  transform: scale(1.05);
+}
+
+/* Video Modal */
+.video-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.video-popup {
+  position: relative;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 600px;
+}
+
+.video-popup video {
+  width: 100%;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: red;
+  color: white;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}/* Footer Styling */
+.footer {
+  background: linear-gradient(to right, #121213, #97999c);
+  color: white;
+  padding: 40px 0;
+  text-align: center;
+  font-family: "Arial", sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+.head{
+  text-align: left;
+}
+.footer-logo h2 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Quick Links and Account */
+.footer-links,
+.footer-social {
+  text-align: left;
+}
+
+.footer-links h3,
+.footer-social h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.footer-links ul,
+.footer-social ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li,
+.footer-social li {
+  margin-bottom: 8px;
+}
+
+.footer-links a,
+.footer-social a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover,
+.footer-social a:hover {
+  color: #ffdd57;
+}
+
+/* Social Icons */
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.social-icon {
+  font-size: 24px;
+  color: white;
+  transition: transform 0.3s ease, color 0.3s;
+}
+
+.social-icon:hover {
+  font-size: 44px;
+  transform: scale(1.2);
+  text-decoration-color: #fe4ff2;
+  text-shadow: #333;
+  color: #ff57dd;
+}
+/* Video Section Styling */
+.video-section {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.video-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px; /* Increased space between video cards */
+  padding: 20px;
+  justify-items: center;
+}
+
+.video-card {
+  width: 100%;
+  max-width: 250px; /* Same width for all cards */
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  transition: transform 0.3s ease-in-out;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.video-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Video Thumbnail Styling */
+.video-thumbnail {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.video-card h3 {
+  margin-top: 8px;
+  font-size: 1rem;
+  text-align: center;
+}
+
+/* Video Modal Popup Styling */
+.video-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.video-popup {
+  position: relative;
+  background: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  max-width: 600px;
+  width: 90%;
+}
+
+.video-popup video {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  padding: 5px;
+  border-radius: 50%;
+}
+
+/* Responsive Design for Small Screens */
+@media (max-width: 1024px) {
+  .video-list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px; /* Maintain spacing on smaller screens */
+  }
+}
+
+@media (max-width: 600px) {
+  .video-list {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 15px; /* Slight gap between single-column layout */
+  }
+}

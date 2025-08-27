@@ -1,0 +1,108 @@
+.offers-section {
+    text-align: center;
+    padding: 40px 20px;
+    /* background: #f8f8f8; */
+    
+    background: linear-gradient(to right, #832eff, #dc9ed3,#fe4ff2);
+  }
+  
+  .offers-section h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+  
+  .offers-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .offer-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 300px;
+    text-align: center;
+  }
+  
+  .offer-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  
+  .offer-card h3 {
+    font-size: 20px;
+    margin: 10px 0;
+    color: #ff5733;
+  }
+  
+  .offer-card p {
+    font-size: 14px;
+    color: #555;
+  }
+  /* Add Sparkle & Glow Effect on Hover */
+.offer-card:hover {
+  position: relative;
+  transition: box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
+  box-shadow: 0 0 15px #ff69b4, 0 0 25px #00bfff, 0 0 35px #32cd32;
+  animation: sparkle 1.5s infinite alternate;
+  transform: scale(1.03);
+}
+
+/* Sparkling Animation */
+@keyframes sparkle {
+  0% {
+    box-shadow: 0 0 10px #ff69b4, 0 0 20px #00bfff, 0 0 30px #32cd32;
+  }
+  25% {
+    box-shadow: 0 0 15px #ff1493, 0 0 25px #1e90ff, 0 0 35px #3cb371;
+  }
+  50% {
+    box-shadow: 0 0 20px #ff4500, 0 0 30px #00ced1, 0 0 40px #8a2be2;
+  }
+  75% {
+    box-shadow: 0 0 25px #ffa500, 0 0 35px #adff2f, 0 0 45px #da70d6;
+  }
+  100% {
+    box-shadow: 0 0 10px #ff69b4, 0 0 20px #00bfff, 0 0 30px #32cd32;
+  }
+}
+
+/* Optional: Add Glow Around the Card on Hover */
+.offer-card:hover::before {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: -5px;
+  right: -5px;
+  bottom: -5px;
+  border-radius: 15px;
+  background: linear-gradient(
+    45deg,
+    #ff69b4,
+    #00bfff,
+    #32cd32,
+    #ff4500,
+    #ff69b4
+  );
+  background-size: 300% 300%;
+  z-index: -1;
+  animation: backgroundGlow 1.5s infinite alternate;
+}
+
+/* Glowing Background Animation */
+@keyframes backgroundGlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}

@@ -1,0 +1,85 @@
+/* Footer Styling */
+.footer {
+    background: linear-gradient(to right, #121213, #97999c);
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+    font-family: "Arial", sans-serif;
+  }
+  
+  .footer-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 20px;
+  }
+  .head{
+    text-align: left;
+  }
+  .footer-logo h2 {
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  /* Quick Links and Account */
+  .footer-links,
+  .footer-social {
+    text-align: left;
+  }
+  
+  .footer-links h3,
+  .footer-social h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  
+  .footer-links ul,
+  .footer-social ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-links li,
+  .footer-social li {
+    margin-bottom: 8px;
+  }
+  
+  .footer-links a,
+  .footer-social a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+  
+  .footer-links a:hover,
+  .footer-social a:hover {
+    color: #ffdd57;
+  }
+  
+  /* Social Icons */
+  .social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+  }
+  
+  .social-icon {
+    font-size: 24px;
+    color: white;
+    transition: transform 0.3s ease, color 0.3s;
+  }
+  
+  .social-icon:hover {
+    transform: scale(1.2);
+    color: #ffdd57;
+  }
+  
+  /* Bottom Footer */
+  .footer-bottom {
+    background: rgba(19, 19, 19, 0.2);
+    padding: 10px;
+    margin-top: 20px;
+    font-size: 14px;
+  }
+  
